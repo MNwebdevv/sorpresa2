@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresa 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card" id="step1">
+        <h1>Adivina la contraseña labubu</h1>
+        <input type="password" id="password" placeholder="Escribí aquí">
+        <br>
+        <button onclick="checkPassword()">Confirmar</button>
+        <div id="error" class="error hidden">casi pero no :p</div>
+        <div id="hint" class="hint hidden">✨ Pista: es lo que más me gusta de vos, en diminutivo jiji (termina en itas) 💕</div>
+    </div>
+
+    <div class="card hidden" id="loading">
+        <h1>⏳ Espera un momento...</h1>
+        <div class="loader"></div>
+    </div>
+
+    <div class="card hidden" id="final">
+        <h1>💖 BEBE 💖</h1>
+        <p class="final">Cada día me enamoro más de vos, gracias por aparecer en mi vida de la manera más random y hermosa posible 💕</p>
+        <img src="https://th.bing.com/th/id/OIP.ls5AcvfG_KbXKednQMJLqwHaHa?w=187&h=187&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" width="120" alt="corazon"/>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
